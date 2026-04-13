@@ -1,0 +1,5 @@
+../Core/Src/vcu_motor_handler.c:36:23:apps_in_percent	1
+../Core/Src/vcu_motor_handler.c:41:9:vcu_motor_handler_init	1
+../Core/Src/vcu_motor_handler.c:47:17:vcu_motor_handler_get_adc	1
+../Core/Src/vcu_motor_handler.c:51:6:vcu_motor_handler_run	5
+../Core/Src/vcu_motor_handler.c:86:6:vcu_interrupt_handler	3

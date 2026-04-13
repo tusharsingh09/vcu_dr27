@@ -1,0 +1,4 @@
+../Core/Src/vcu_sdio.c:21:9:vcu_mount_disk	2
+../Core/Src/vcu_sdio.c:29:6:vcu_unmount_disk	1
+../Core/Src/vcu_sdio.c:34:9:vcu_write_disk	3
+../Core/Src/vcu_sdio.c:49:15:vcu_get_file_status	1
