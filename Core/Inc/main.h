@@ -51,6 +51,8 @@ extern "C" {
 
 /* USER CODE END EM */
 
+void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
+
 /* Exported functions prototypes ---------------------------------------------*/
 void Error_Handler(void);
 
@@ -72,8 +74,8 @@ void Error_Handler(void);
 #define USART_RX_GPIO_Port GPIOA
 #define APPS_OUT_Pin GPIO_PIN_4
 #define APPS_OUT_GPIO_Port GPIOA
-#define LD2_Pin GPIO_PIN_5
-#define LD2_GPIO_Port GPIOA
+#define BRAKE_OUT_Pin GPIO_PIN_5
+#define BRAKE_OUT_GPIO_Port GPIOA
 #define DRIVER_POT_Pin GPIO_PIN_6
 #define DRIVER_POT_GPIO_Port GPIOA
 #define BPS_IN_Pin GPIO_PIN_4
@@ -94,6 +96,8 @@ void Error_Handler(void);
 #define TMS_GPIO_Port GPIOA
 #define TCK_Pin GPIO_PIN_14
 #define TCK_GPIO_Port GPIOA
+#define SPEAKER_OUT_Pin GPIO_PIN_15
+#define SPEAKER_OUT_GPIO_Port GPIOA
 #define SWO_Pin GPIO_PIN_3
 #define SWO_GPIO_Port GPIOB
 

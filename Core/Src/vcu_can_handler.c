@@ -12,7 +12,10 @@ static uint8_t RxData[8];
 
 void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef *hcan) {
     if (HAL_CAN_GetRxMessage(hcan, CAN_RX_FIFO0, &RxHeader, RxData) == HAL_OK) {
-    	printf("[ %x ]\n", RxHeader.ExtId);
+    	printf("[ %x ] = ", RxHeader.ExtId);
+    	for(uint8_t i=0;i<8;i++)
+    		printf("%x", RxData[i]);
+    	printf("\n");
     }
 }
 
